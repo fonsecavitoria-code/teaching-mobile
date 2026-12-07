@@ -1,0 +1,10 @@
+{
+  "c0": true,
+  "e0": "Durante a análise da interface, foram identificadas três possíveis barreiras de acessibilidade:\n1. Falta de feedback visual quando o usuário pressiona um botão, dificultando a identificação de que a ação foi realizada.\n2. Alguns controles podem apresentar áreas de toque pequenas, dificultando a utilização.\n3. Falta de descrições acessíveis em botões e ícones, dificultando a compreensão de suas funções.\nAs duas prioridades escolhidas para correção são melhorar o feedback visual dos botões e aumentar as áreas de toque para pelo menos 48 × 48 dp.",
+  "c1": true,
+  "e1": "Foi proposta uma melhoria na organização visual da interface utilizando imagem local e agrupamento de textos e elementos visuais.\n\nA imagem foi organizada ao lado das informações, melhorando a distribuição dos elementos e facilitando a leitura.\n\nTambém foram considerados os alinhamentos, espaçamentos, tamanhos das fontes e cores, buscando uma interface mais organizada, bonita e fácil de utilizar.\n\nAs melhorias preservam as funcionalidades e regras de negócio existentes no aplicativo.",
+  "c2": true,
+  "e2": "Foi proposta uma melhoria na interação dos botões para que o usuário receba uma resposta visual ao pressioná-los.\n\nTambém foi considerada a adequação das áreas de toque para pelo menos 48 × 48 dp, facilitando a utilização dos controles.\n\nForam consideradas melhorias de acessibilidade, com identificação clara da função dos botões e descrições que ajudam os leitores de tela.\n\nAlém disso, os estados importantes da interface devem ser apresentados por textos, não dependendo apenas das cores.",
+  "c3": true,
+  "e3": "Durante o teste de utilização, a proposta é permitir que outra pessoa utilize o aplicativo durante 60 segundos sem receber explicações.\n\nUma barreira a ser investigada é a dificuldade de identificar quando um botão foi pressionado.\n\nA correção proposta é melhorar o feedback visual dos botões, tornando mais perceptível a resposta ao toque.\n\nApós a correção, a outra pessoa deverá testar novamente a interface para verificar se a utilização ficou mais clara e intuitiva."
+}
